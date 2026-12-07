@@ -3,6 +3,7 @@ permalink: /
 title: ""
 excerpt: ""
 author_profile: true
+body_class: homepage-cards
 redirect_from: 
   - /about/
   - /about.html
@@ -15,30 +16,41 @@ redirect_from:
 {% endif %}
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
-<span class='anchor' id='about-me'></span>
-
 <div style="width: 100%; margin-bottom: 40px;">
-  <img src="{{ '/images/Vision2.png' | relative_url }}"
+  <img src="{{ '/images/Vision4.png' | relative_url }}"
        alt="Research Vision"
        style="display: block; width: 100%; height: auto;">
 </div>
 
 
 
+<section class="content-card" markdown="1" aria-labelledby="about-me">
+
 # About Me
 I am a PhD candidate in Electrical Engineering at Wuhan University, China. Aiming to improve the **efficiency, flexibility, and coordination** of power systems through **intelligent decision-making**, my research focuses on **demand-side energy management**, including multi-energy coordination, demand response, energy sharing, and peer-to-peer energy trading.
 
+</section>
+
 # Research Overview
 
-<div style="text-align: center; margin: 25px 0;">
-  <img
-    src="/images/Research%20Overview.png"
-    alt="Research Overview of Energy System Optimization and Interaction Strategies for Demand-Side Prosumers"
-    style="width: 100%; max-width: 900px; height: auto;"
-  >
+<div class="research-overview-grid">
+  <div class="research-overview-image">
+    <img src="{{ '/images/ResearchO.png' | relative_url }}"
+         alt="Research overview: prosumer integrated energy systems, multi-energy coordination, demand response, energy sharing, and energy trading">
+  </div>
+  <div class="research-overview-topics" aria-label="Research topics">
+    <a class="research-topic-card" href="{{ '/research/' | relative_url }}" target="_self"><strong>Multi-Energy Coordinated Planning of Prosumer Integrated Energy Systems Considering Source-Load Uncertainties</strong></a>
+    <a class="research-topic-card" href="{{ '/research/' | relative_url }}" target="_self"><strong>Multi-Time-Scale Coordinated Scheduling of Prosumer Integrated Energy Systems Considering Multi-Energy Demand Response</strong></a>
+    <a class="research-topic-card" href="{{ '/research/' | relative_url }}" target="_self"><strong>Risk-Averse Cooperative Operation Strategy for Prosumer Shared Energy Storage Systems Based on Asymmetric Nash Bargaining</strong></a>
+    <a class="research-topic-card" href="{{ '/research/' | relative_url }}" target="_self"><strong>P2P Energy Trading Strategy for Prosumer Clusters Based on Multi-Agent Deep Reinforcement Learning</strong></a>
+  </div>
 </div>
 
+<section class="content-card" markdown="1" aria-labelledby="news">
+
 # News
+
+- **Nov. 24, 2026** - I successfully defended my Ph.D. thesis, “<strong class="news-award">Energy System Optimization and Interaction Strategies for Demand-Side Prosumers</strong>”!
 
 - **Jun. 2026** - Our paper “<a class="news-paper-link" href="https://doi.org/10.13336/j.1003-6520.hve.20260199">Asymmetric Nash Bargaining-based Cooperative Operation Strategy for Shared Energy Storage Systems</a>” was published online ahead of print in **High Voltage Engineering**.
 
@@ -47,11 +59,17 @@ I am a PhD candidate in Electrical Engineering at Wuhan University, China. Aimin
 - **Jun. 2023** - Received the <strong class="news-award">Best Paper Award</strong> at the IEEE International Conference on Predictive Control of Electrical Drives and Power Electronics (PRECEDE 2023).
 {: .news-list tabindex="0" aria-labelledby="news"}
 
+</section>
+
+<section class="content-card" markdown="1" aria-labelledby="education">
+
 # Education
 - 2021 - now, Ph.D., Wuhan University,  Electrical Engineering
 - 2023 - 2024, Joint Ph.D., UniversitatPolitècnicade Catalunya (UPC),  Electrical Engineering
 - 2017 - 2019, M.Sc., Huazhong University of Science and Technology,  Electrical Engineering
 - 2012 - 2016, B.Sc., Huazhong University of Science and Technology,  Electrical Engineering and Automation
+
+</section>
 
 # Publications
 

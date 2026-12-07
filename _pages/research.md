@@ -4,6 +4,7 @@ permalink: /research/
 title: "Research"
 excerpt: "Research on energy system optimization, intelligent energy management, and AI-driven decision-making for distributed energy systems."
 author_profile: true
+body_class: research-page
 ---
 
 My research focuses on **demand-side energy management**, including multi-energy coordination, demand response, energy sharing, and peer-to-peer energy trading.
